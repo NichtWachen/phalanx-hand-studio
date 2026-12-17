@@ -1,6 +1,13 @@
 # 模型来源与使用说明 — Phalanx Hand Studio
 
-本项目只打包一套手部模型：以用户提供的 `TripoHand.glb` 为源模型、在用户保存的解剖骨架上重新生成蒙皮的版本。代码与界面按 [LICENSE](LICENSE) 的 MIT 授权发布；模型资产不适用 MIT。
+本项目只打包一套手部模型：以用户提供的 `TripoHand.glb` 为源模型、在用户保存的解剖骨架上重新生成蒙皮的版本。代码、界面与文档按 [LICENSE](LICENSE) 的 MIT 授权发布；根目录的 MIT LICENSE **不适用于**下列模型资产及其衍生文件：
+
+- `TripoHand.glb`
+- `src/assets/hand-tripo.glb`
+- `src/assets/preset-icons.js`
+- `tripo-hand/rig/` 中的 `.blend` / `.glb` 文件
+- `docs/screenshots/` 与 `docs/exports/` 中渲染当前模型的图片
+- `PHALANX-hand-studio.html` 与构建产物中内嵌的模型网格数据
 
 ## 源模型
 

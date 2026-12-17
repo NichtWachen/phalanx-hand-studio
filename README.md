@@ -4,6 +4,8 @@
 
 一个极简编辑风格的三渲二手部参考工具：用 Three.js 渲染一只 20 关节手部模型，调整姿势、双色布光、线宽与配色，然后导出透明底 PNG。界面全部由 HTML / CSS 实现，Canvas 只负责手部模型。
 
+[GitHub Repository](https://github.com/NichtWachen/phalanx-hand-studio) · [Issues](https://github.com/NichtWachen/phalanx-hand-studio/issues) · [MIT License](LICENSE) for code and documentation
+
 ![原生渲染手势总览](docs/screenshots/00-contact-sheet.png)
 
 > **Phalanx**（指骨）— 手部由一节节指骨构成，绘画参考也由此开始。
