@@ -1,0 +1,12 @@
+﻿* text=auto eol=lf
+
+# Binary assets
+*.glb binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
+# generated single-file build with inlined binary assets
+PHALANX-hand-studio.html binary

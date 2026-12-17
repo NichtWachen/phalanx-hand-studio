@@ -1,0 +1,47 @@
+# dependencies, local caches, and build output
+node_modules/
+.npm-cache/
+.tools/
+.vite/
+.tmp/
+research/
+dist/
+dist-standalone/
+*.log
+*.blend1
+__pycache__/
+*.pyc
+.venv/
+
+# never commit local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# local verification browser profiles
+.edge-profile*/
+.edge-profile*
+
+# local-only reference material and experimental hand studies
+references/
+selfmade-hand/
+tripo-hand/inspect/
+
+# generated inspection output (local development only)
+tripo-hand/rig/user-rig-inspection.json
+
+# local-only developer helpers (not part of the published project)
+tools/analyse_refs.py
+tools/canonical_refs.py
+tools/ref_landmarks.py
+tools/inspect_tripo.py
+tools/inspect_tripo_geo.py
+tools/inspect_user_rig.py
+tools/legacy_tripo_landmarks.py
+tools/mcp_launcher.py
+tripo-hand/rig/legacy_build_auto_rig.py

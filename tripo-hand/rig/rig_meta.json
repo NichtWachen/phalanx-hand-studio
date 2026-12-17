@@ -1,0 +1,380 @@
+{
+ "source": "TripoHand.glb",
+ "rig_source": "user-edited tripo-hand-rigged.blend (anatomical re-rig; source file kept unchanged)",
+ "source_blend": "tripo-hand-rigged.blend",
+ "source_blend_sha256": "6788fcb938bca0f3b2990d7c0eda90f2ddba171cb0c50435e6101124057ab758",
+ "source_blend_mtime": "2026-12-16 20:53:04",
+ "weight_mode": "auto",
+ "auto_weight_error": "",
+ "weights": {
+  "zero_weight_verts": 0,
+  "sum_not_one": 0,
+  "max_influences": 4,
+  "avg_influences": 2.2,
+  "dominant": {
+   "palm": 1372,
+   "thumb_1": 616,
+   "thumb_2": 489,
+   "thumb_3": 460,
+   "index_1": 746,
+   "index_2": 573,
+   "index_3": 390,
+   "index_4": 343,
+   "middle_1": 307,
+   "middle_2": 596,
+   "middle_3": 382,
+   "middle_4": 411,
+   "ring_1": 281,
+   "ring_2": 576,
+   "ring_3": 329,
+   "ring_4": 343,
+   "little_1": 865,
+   "little_2": 432,
+   "little_3": 255,
+   "little_4": 233
+  },
+  "influenced": {
+   "palm": 2064,
+   "thumb_1": 1745,
+   "thumb_2": 1223,
+   "thumb_3": 625,
+   "index_1": 2176,
+   "index_2": 1252,
+   "index_3": 713,
+   "index_4": 490,
+   "middle_1": 1438,
+   "middle_2": 1353,
+   "middle_3": 698,
+   "middle_4": 534,
+   "ring_1": 1451,
+   "ring_2": 1268,
+   "ring_3": 631,
+   "ring_4": 470,
+   "little_1": 2041,
+   "little_2": 951,
+   "little_3": 507,
+   "little_4": 359
+  }
+ },
+ "removed_influences": 1448,
+ "zero_weight_fallback": 0,
+ "thumb_ip_roll": {
+  "bone": "thumb_3",
+  "angle_deg": 90,
+  "handedness": "left-hand -90° (stored as right-hand +90°)",
+  "roll_before_deg": -20.475,
+  "roll_after_deg": 69.525
+ },
+ "limit_influences": 4,
+ "bones": {
+  "palm": {
+   "parent": null,
+   "head": [
+    0.006243,
+    -0.018111,
+    0.008542
+   ],
+   "tail": [
+    0.042921,
+    -0.013243,
+    -0.005487
+   ],
+   "length": 0.03957,
+   "use_connect": false
+  },
+  "thumb_1": {
+   "parent": "palm",
+   "head": [
+    0.056989,
+    -0.030562,
+    -0.011439
+   ],
+   "tail": [
+    0.08605,
+    -0.044995,
+    -0.012952
+   ],
+   "length": 0.032483,
+   "use_connect": false
+  },
+  "thumb_2": {
+   "parent": "thumb_1",
+   "head": [
+    0.08605,
+    -0.044995,
+    -0.012952
+   ],
+   "tail": [
+    0.117805,
+    -0.053623,
+    -0.012952
+   ],
+   "length": 0.032907,
+   "use_connect": true
+  },
+  "thumb_3": {
+   "parent": "thumb_2",
+   "head": [
+    0.117805,
+    -0.053623,
+    -0.012952
+   ],
+   "tail": [
+    0.147066,
+    -0.061211,
+    -0.01126
+   ],
+   "length": 0.030276,
+   "use_connect": true
+  },
+  "index_1": {
+   "parent": "palm",
+   "head": [
+    0.066001,
+    -0.023083,
+    0.00294
+   ],
+   "tail": [
+    0.118332,
+    -0.016902,
+    0.011901
+   ],
+   "length": 0.053451,
+   "use_connect": false
+  },
+  "index_2": {
+   "parent": "index_1",
+   "head": [
+    0.118332,
+    -0.016902,
+    0.011901
+   ],
+   "tail": [
+    0.154887,
+    -0.01394,
+    0.016667
+   ],
+   "length": 0.036983,
+   "use_connect": true
+  },
+  "index_3": {
+   "parent": "index_2",
+   "head": [
+    0.154887,
+    -0.01394,
+    0.016667
+   ],
+   "tail": [
+    0.184703,
+    -0.01106,
+    0.013275
+   ],
+   "length": 0.030147,
+   "use_connect": true
+  },
+  "index_4": {
+   "parent": "index_3",
+   "head": [
+    0.184703,
+    -0.01106,
+    0.013275
+   ],
+   "tail": [
+    0.211213,
+    -0.008032,
+    0.007093
+   ],
+   "length": 0.027389,
+   "use_connect": true
+  },
+  "middle_1": {
+   "parent": "palm",
+   "head": [
+    0.064817,
+    -0.010219,
+    0.007171
+   ],
+   "tail": [
+    0.111611,
+    -0.001263,
+    0.01527
+   ],
+   "length": 0.048327,
+   "use_connect": false
+  },
+  "middle_2": {
+   "parent": "middle_1",
+   "head": [
+    0.111611,
+    -0.001263,
+    0.01527
+   ],
+   "tail": [
+    0.152938,
+    0.009781,
+    0.020782
+   ],
+   "length": 0.043131,
+   "use_connect": true
+  },
+  "middle_3": {
+   "parent": "middle_2",
+   "head": [
+    0.152938,
+    0.009781,
+    0.020782
+   ],
+   "tail": [
+    0.185321,
+    0.017641,
+    0.01578
+   ],
+   "length": 0.033697,
+   "use_connect": true
+  },
+  "middle_4": {
+   "parent": "middle_3",
+   "head": [
+    0.185321,
+    0.017641,
+    0.01578
+   ],
+   "tail": [
+    0.215103,
+    0.024203,
+    0.008351
+   ],
+   "length": 0.031388,
+   "use_connect": true
+  },
+  "ring_1": {
+   "parent": "palm",
+   "head": [
+    0.06123,
+    0.001215,
+    0.006775
+   ],
+   "tail": [
+    0.105056,
+    0.0155,
+    0.014938
+   ],
+   "length": 0.046812,
+   "use_connect": false
+  },
+  "ring_2": {
+   "parent": "ring_1",
+   "head": [
+    0.105056,
+    0.0155,
+    0.014938
+   ],
+   "tail": [
+    0.143015,
+    0.028293,
+    0.018051
+   ],
+   "length": 0.040178,
+   "use_connect": true
+  },
+  "ring_3": {
+   "parent": "ring_2",
+   "head": [
+    0.143015,
+    0.028293,
+    0.018051
+   ],
+   "tail": [
+    0.170314,
+    0.037015,
+    0.012886
+   ],
+   "length": 0.02912,
+   "use_connect": true
+  },
+  "ring_4": {
+   "parent": "ring_3",
+   "head": [
+    0.170314,
+    0.037015,
+    0.012886
+   ],
+   "tail": [
+    0.195667,
+    0.045599,
+    0.004666
+   ],
+   "length": 0.028,
+   "use_connect": true
+  },
+  "little_1": {
+   "parent": "palm",
+   "head": [
+    0.054665,
+    0.009798,
+    0.0035
+   ],
+   "tail": [
+    0.098618,
+    0.029691,
+    0.013021
+   ],
+   "length": 0.049176,
+   "use_connect": false
+  },
+  "little_2": {
+   "parent": "little_1",
+   "head": [
+    0.098618,
+    0.029691,
+    0.013021
+   ],
+   "tail": [
+    0.126348,
+    0.044605,
+    0.014106
+   ],
+   "length": 0.031504,
+   "use_connect": true
+  },
+  "little_3": {
+   "parent": "little_2",
+   "head": [
+    0.126348,
+    0.044605,
+    0.014106
+   ],
+   "tail": [
+    0.144972,
+    0.055176,
+    0.009232
+   ],
+   "length": 0.021963,
+   "use_connect": true
+  },
+  "little_4": {
+   "parent": "little_3",
+   "head": [
+    0.144972,
+    0.055176,
+    0.009232
+   ],
+   "tail": [
+    0.161774,
+    0.064089,
+    0.001423
+   ],
+   "length": 0.020559,
+   "use_connect": true
+  }
+ },
+ "vertices_original": 9999,
+ "polygons": 19994,
+ "glb_bytes": 567896,
+ "export_error": "",
+ "source_sha_before": "6788fcb938bca0f3b2990d7c0eda90f2ddba171cb0c50435e6101124057ab758",
+ "source_sha_after": "6788fcb938bca0f3b2990d7c0eda90f2ddba171cb0c50435e6101124057ab758",
+ "seconds": 0.8,
+ "output_blend": "tripo-hand/rig/tripo-hand-rigged-weighted.blend",
+ "output_glb": "tripo-hand/rig/tripo-hand-rigged.glb"
+}

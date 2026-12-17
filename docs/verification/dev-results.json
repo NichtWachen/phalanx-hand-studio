@@ -1,0 +1,171 @@
+{
+  "at": "2026-12-17T05:35:42.707Z",
+  "url": "http://127.0.0.1:5173/",
+  "total": 34,
+  "passed": 34,
+  "failed": 0,
+  "results": [
+    {
+      "name": "legacy model asset and source files are gone",
+      "pass": true
+    },
+    {
+      "name": "app sources contain no legacy branding",
+      "pass": true
+    },
+    {
+      "name": "only the Tripo asset is bundled",
+      "pass": true
+    },
+    {
+      "name": "weights regenerated on the anatomical rig",
+      "pass": true,
+      "detail": "{\"avg\":2.2,\"zero\":0,\"glb\":567896}"
+    },
+    {
+      "name": "thumb IP roll correction is present in binding metadata",
+      "pass": true,
+      "detail": "{\"bone\":\"thumb_3\",\"angle_deg\":90,\"handedness\":\"left-hand -90° (stored as right-hand +90°)\",\"roll_before_deg\":-20.475,\"roll_after_deg\":69.525}"
+    },
+    {
+      "name": "OPEN preset is zeroed except index_2 spread +2 and little_2 spread -5",
+      "pass": true,
+      "detail": "[[\"index_2\",[0,2,0]],[\"little_2\",[0,-5,0]]]"
+    },
+    {
+      "name": "rotation axis removed from presets/UI",
+      "pass": true
+    },
+    {
+      "name": "palette list is Default then Dark with exact requested colours",
+      "pass": true,
+      "detail": "[{\"id\":\"default\",\"cn\":\"默认\",\"en\":\"Default\",\"base\":\"#F2EBE5\",\"shade\":\"#E2D6D1\"},{\"id\":\"dark\",\"cn\":\"深色\",\"en\":\"Dark\",\"base\":\"#F2E1D8\",\"shade\":\"#CFA29C\"}]"
+    },
+    {
+      "name": "page boots without a WebGL error",
+      "pass": true
+    },
+    {
+      "name": "branding renamed to Phalanx Hand Studio / PHALANX",
+      "pass": true,
+      "detail": "{\"title\":\"Phalanx Hand Studio — 手部线稿参考生成器\",\"wordmark\":\"PHALANX\"}"
+    },
+    {
+      "name": "red seal and old model/credit UI removed",
+      "pass": true,
+      "detail": "{\"topButtons\":0,\"footerRight\":\"内容声明 ↗\"}"
+    },
+    {
+      "name": "bottom-right content-statement button renamed",
+      "pass": true,
+      "detail": "内容声明 ↗"
+    },
+    {
+      "name": "LINK tab precedes JOINT and is the initial tab",
+      "pass": true,
+      "detail": "{\"order\":[\"link\",\"joint\"],\"active\":[\"link\"],\"pane\":\"pose-pane-link\",\"reset\":\"联动归零 ↺\",\"caption\":\"联动值持续保留并叠加；不随切页、单关节修改或预设载入而烘焙。\"}"
+    },
+    {
+      "name": "single-joint editor exposes exactly two sliders (no rotation)",
+      "pass": true,
+      "detail": "{\"sliders\":2,\"labels\":[\"屈曲 FLEX\",\"侧摆 SPREAD\"],\"reset\":\"当前关节归零 ↺\"}"
+    },
+    {
+      "name": "palette buttons are Default, Dark, then custom",
+      "pass": true,
+      "detail": "{\"btns\":[\"default\",\"dark\",\"custom\"],\"name\":\"默认 / Default\",\"colors\":{\"default\":[\"#F2EBE5\",\"#E2D6D1\"],\"dark\":[\"#F2E1D8\",\"#CFA29C\"]}}"
+    },
+    {
+      "name": "Dark palette applies the original porcelain pair",
+      "pass": true,
+      "detail": "{\"id\":\"dark\",\"stage\":{\"base\":\"#F2E1D8\",\"shade\":\"#CFA29C\"},\"name\":\"深色 / Dark\"}"
+    },
+    {
+      "name": "custom palette button reveals two editable colours",
+      "pass": true,
+      "detail": "{\"rowHidden\":false,\"inputs\":[\"#f2ebe5\",\"#e2d6d1\"],\"name\":\"自定义 / Custom\"}"
+    },
+    {
+      "name": "custom colours apply to the renderer and persist under new keys",
+      "pass": true,
+      "detail": "{\"stage\":{\"base\":\"#EADFD8\",\"shade\":\"#CDBCB3\"},\"stored\":{\"base\":\"#EADFD8\",\"shade\":\"#CDBCB3\"}}"
+    },
+    {
+      "name": "MIRROR sits above RESET and matches its size",
+      "pass": true,
+      "detail": "{\"stack\":[\"mirror-toggle\",\"reset-view\"],\"m\":{\"w\":78,\"h\":24,\"top\":754,\"left\":719.234375},\"r\":{\"w\":78,\"h\":24,\"top\":784,\"left\":719.234375},\"scale\":[10,10,10],\"light\":{\"azimuth\":302,\"elevation\":30,\"threshold\":0.08},\"quats\":{\"palm\":[-0.657206654548645,-0.4047413170337677,-0.49533209204673767,0.3986353278160095],\"thumb_1\":[0.11295510828495026,0.07832816988229752,-0.30278393626213074,0.943094789981842],\"thumb_2\":[0.026611555367708206,0.06901023536920547,0.09676631540060043,0.9925552010536194],\"thumb_3\":[0.01850801333785057,0.5846502184867859,0.02172948233783245,0.8107832074165344],\"index_1\":[0.26210999488830566,0.1213289126753807,-0.012865058146417141,0.9572941660881042],\"index_2\":[-0.01956384143282382,-0.03769863294236501,-0.0020419222449654362,0.9990955673862697],\"index_3\":[-0.1202843189239502,-0.0717134103178978,0.012464066967368126,0.9900674223899841],\"index_4\":[-0.05495608225464821,-0.06994576752185822,0.018785599619150162,0.9958587288856506],\"middle_1\":[0.26233264803886414,0.1340274065732956,0.027164019644260406,0.955238401889801],\"middle_2\":[-0.02120346575975418,-0.1008044108748436,0.03497462347149849,0.9940652847290039],\"middle_3\":[-0.13858965039253235,-0.010366788133978844,0.0003895609697792679,0.9902955889701843],\"middle_4\":[-0.04607599601149559,-0.07175897806882858,-0.0026349450927227736,0.9963536858558655],\"ring_1\":[0.2662867605686188,0.11319291591644287,0.08572859317064285,0.9533778429031372],\"ring_2\":[-0.04888789355754852,-0.09487631916999817,0.004388925153762102,0.9942782521247864],\"ring_3\":[-0.12771913409233093,-0.019255148246884346,0.005431619007140398,0.9916085600852966],\"ring_4\":[-0.057111870497465134,-0.06833261251449585,0.01954684592783451,0.9958347082138062],\"little_1\":[0.2756851017475128,0.10348759591579437,0.1385786086320877,0.9455601572990417],\"little_2\":[-0.07988482884243599,-0.06975411173902671,-0.011589947808889875,0.9942929637104868],\"little_3\":[-0.1267538070678711,-0.06462659686803818,0.02522153966128826,0.9895053505897522],\"little_4\":[-0.08387941122055054,-0.014266712591052055,0.0023879529908299446,0.9963709712028503]}}"
+    },
+    {
+      "name": "MIRROR flips only the model geometry (light + bone rotations untouched)",
+      "pass": true,
+      "detail": "{\"scale\":[10,10,-10],\"quatsSame\":true,\"light\":{\"azimuth\":302,\"elevation\":30,\"threshold\":0.08}}"
+    },
+    {
+      "name": "thumb IP joint still articulates while mirrored",
+      "pass": true,
+      "detail": "{\"mirror\":true,\"pose\":[35,0,0],\"base\":[35,0,0],\"labels\":[\"屈曲 FLEX\",\"侧摆 SPREAD\"],\"quat\":[-0.16686587781201767,0.5497550713213489,0.2580077410870806,0.7767606776113857]}"
+    },
+    {
+      "name": "MIRROR toggles back cleanly",
+      "pass": true,
+      "detail": "{\"state\":false,\"scale\":[10,10,10]}"
+    },
+    {
+      "name": "OPEN gesture loads with only the two requested spreads",
+      "pass": true,
+      "detail": "[[\"index_2\",[0,2,0]],[\"little_2\",[0,-5,0]]]"
+    },
+    {
+      "name": "linkage controls can be set from the UI",
+      "pass": true,
+      "detail": "{\"hand\":{\"x\":0.6,\"y\":0.77},\"fingers\":{\"thumb\":0,\"index\":1,\"middle\":0,\"ring\":0,\"little\":0}}"
+    },
+    {
+      "name": "editing a joint never bakes/clears the linkage values",
+      "pass": true,
+      "detail": "{\"link\":{\"hand\":{\"x\":0.6,\"y\":0.77},\"fingers\":{\"thumb\":0,\"index\":1,\"middle\":0,\"ring\":0,\"little\":0}},\"baseThumb\":[25,0,0],\"poseThumb\":[43.480000000000004,0,0]}"
+    },
+    {
+      "name": "resetting a joint keeps the linkage layer",
+      "pass": true,
+      "detail": "{\"link\":{\"hand\":{\"x\":0.6,\"y\":0.77},\"fingers\":{\"thumb\":0,\"index\":1,\"middle\":0,\"ring\":0,\"little\":0}},\"baseThumb\":[0,0,0],\"tab\":\"joint\"}"
+    },
+    {
+      "name": "loading a preset replaces the joint layer but preserves linkage (effective pose = base + link)",
+      "pass": true,
+      "detail": "{\"link\":{\"hand\":{\"x\":0.6,\"y\":0.77},\"fingers\":{\"thumb\":0,\"index\":1,\"middle\":0,\"ring\":0,\"little\":0}},\"active\":\"fist\"}"
+    },
+    {
+      "name": "linkage values survive tab switches (JOINT → LINK)",
+      "pass": true
+    },
+    {
+      "name": "native transparent export still works under the new UI",
+      "pass": true,
+      "detail": "{\"bytes\":101543,\"width\":1200,\"height\":1500,\"corners\":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],\"center\":[242,235,229,255]}"
+    },
+    {
+      "name": "export filenames use the phalanx_ prefix",
+      "pass": true,
+      "detail": "{\"filename\":\"phalanx_fist_cel_1800x2250.png\",\"download\":\"phalanx_fist_cel_1800x2250.png\"}"
+    },
+    {
+      "name": "content-statement dialog opens with the provided content statement",
+      "pass": true,
+      "detail": "{\"open\":true,\"title\":\"内容声明\",\"label\":\"CONTENT STATEMENT / 内容声明\",\"text\":\"CONTENT STATEMENT / 内容声明\\n关闭 ×\\n内容声明\\n\\n该网页主体程序与框架及网页交互由DeepSeek进行开发，人类作者NichtWachen负责项目规划、审美约束、部分内容生产与实机交互测试等。\\n\\n考虑到目前LLM Agents（以及人类作者本身）对于手部等有机型建模能力的欠缺，模型Mesh本身使用Tripo直接生成（私有/可商用）；其骨骼与权重由DeepSeek给出大致框架，由NichtWachen精细调整位置。\\n\\n在未来该项目可能改用手工建模等来源的，更加精致、平滑、符合二次元风格且非扩散式生成的Mesh，以减少渲染产生的杂线与不规范。\"}"
+    },
+    {
+      "name": "statement dialog closes cleanly",
+      "pass": true
+    },
+    {
+      "name": "settings/presets now use phalanx.* storage keys",
+      "pass": true,
+      "detail": "[\"phalanx.settings.v1\"]"
+    },
+    {
+      "name": "no console/page errors",
+      "pass": true
+    }
+  ]
+}

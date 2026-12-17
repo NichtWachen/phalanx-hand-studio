@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-17T05:35:53.676Z",
+  "file": "PHALANX-hand-studio.html",
+  "bytes": 1637411,
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "name": "single-file HTML exists with the new brand filename",
+      "pass": true,
+      "detail": "PHALANX-hand-studio.html 1637411 bytes"
+    },
+    {
+      "name": "old standalone filename is gone",
+      "pass": true
+    },
+    {
+      "name": "bundle boots from file:// without external network requests",
+      "pass": true,
+      "detail": "{\"error\":\"\",\"httpRequests\":[]}"
+    },
+    {
+      "name": "bundle shows the new Phalanx brand",
+      "pass": true,
+      "detail": "{\"title\":\"Phalanx Hand Studio — 手部线稿参考生成器\",\"wordmark\":\"PHALANX\"}"
+    },
+    {
+      "name": "no legacy model UI or credit text remains in the bundle",
+      "pass": true,
+      "detail": "{\"seal\":false,\"modelButtons\":0,\"creditButtons\":0,\"banned\":false,\"statement\":\"内容声明 ↗\"}"
+    },
+    {
+      "name": "bundle LINK tab is first/default and the joint editor has two sliders",
+      "pass": true,
+      "detail": "{\"linkActive\":\"link\",\"order\":[\"link\",\"joint\"],\"sliders\":2}"
+    },
+    {
+      "name": "bundle palettes are Default, Dark, Custom",
+      "pass": true,
+      "detail": "[\"default\",\"dark\",\"custom\"]"
+    },
+    {
+      "name": "bundle OPEN preset carries only index_2 +2 / little_2 -5",
+      "pass": true,
+      "detail": "[[\"index_2\",[0,2,0]],[\"little_2\",[0,-5,0]]]"
+    },
+    {
+      "name": "bundle linkage layer survives joint editing without baking",
+      "pass": true,
+      "detail": "{\"link\":{\"hand\":{\"x\":0.55,\"y\":0.67},\"fingers\":{\"thumb\":0,\"index\":0,\"middle\":0,\"ring\":0,\"little\":0}},\"base\":[20,0,0]}"
+    },
+    {
+      "name": "bundle MIRROR flips the model, keeps light, and renders",
+      "pass": true,
+      "detail": "{\"scale\":[10,10,-10],\"light\":{\"azimuth\":302,\"elevation\":30,\"threshold\":0.08}}"
+    },
+    {
+      "name": "bundle exports a 1200×1500 transparent PNG",
+      "pass": true,
+      "detail": "{\"width\":1200,\"height\":1500,\"bytes\":82025,\"prefix\":\"data:image/png;base64,\"}"
+    },
+    {
+      "name": "bundle export uses the phalanx_ filename prefix",
+      "pass": true,
+      "detail": "phalanx_custom_cel_1800x2250.png"
+    },
+    {
+      "name": "bundle content-statement dialog opens with the provided content statement",
+      "pass": true,
+      "detail": "{\"open\":true,\"title\":\"内容声明\"}"
+    },
+    {
+      "name": "bundle runs without console/page errors",
+      "pass": true
+    }
+  ]
+}
